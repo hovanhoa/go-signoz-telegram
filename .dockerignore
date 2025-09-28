@@ -1,0 +1,42 @@
+# Git
+.git
+.gitignore
+
+# Documentation
+README.md
+*.md
+
+# Build artifacts
+bin/
+coverage.out
+coverage.html
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files (should be passed via --env-file)
+.env
+.env.local
+.env.*.local
+
+# Test files
+*_test.go
+test/
+
+# Air configuration (for live reload)
+.air.toml
+
+# Temporary files
+tmp/
+temp/
